@@ -1,0 +1,7 @@
+{
+  "item": "minecraft:apple",
+  "thirst_restoration": 2,
+  "quenched_restoration": 1,
+  "is_dirty": false,
+  "enabled": true
+}

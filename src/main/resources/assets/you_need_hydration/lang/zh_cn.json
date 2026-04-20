@@ -1,0 +1,56 @@
+{
+  "item.you_need_hydration.dirty_water_bowl": "脏水碗",
+  "item.you_need_hydration.purified_water_bowl": "纯净水碗",
+  "item.you_need_hydration.dirty_water_bottle": "脏水瓶",
+  "item.you_need_hydration.purified_water_bottle": "净化水瓶",
+  "item.you_need_hydration.leather_kettle": "皮革水壶",
+  
+  "effect.you_need_hydration.thirst": "口渴",
+  
+  "itemGroup.you_need_hydration": "你需要补水喵",
+  
+  "thirst.you_need_hydration.thirst": "口渴度",
+  "thirst.you_need_hydration.quenched": "解渴度",
+  "thirst.you_need_hydration.exhaustion": "口渴消耗",
+  
+  "tooltip.you_need_hydration.dirty_water": "脏水 - 恢复口渴度",
+  "tooltip.you_need_hydration.purified_water": "纯净水 - 最佳恢复效果",
+  "tooltip.you_need_hydration.kettle_drinks": "剩余饮用次数: %1$s/%2$s",
+  "tooltip.you_need_hydration.kettle_empty": "空水壶 - 右键水源装水",
+  "tooltip.you_need_hydration.water_dirty": "§c脏水§r - 扔到热源旁净化",
+  "tooltip.you_need_hydration.water_purified": "§b纯净水§r",
+  
+  "death.attack.thirst": "%1$s因口渴而死亡",
+  "death.attack.thirst.player": "%1$s在试图逃离%2$s时因口渴而死亡",
+  
+  "gui.you_need_hydration.config_title": "水分配置",
+  "gui.you_need_hydration.config_title_with_profile": "水分配置 - %s",
+  "gui.you_need_hydration.config_selection_title": "配置选择",
+  "gui.you_need_hydration.item_id": "物品ID",
+  "gui.you_need_hydration.thirst": "口渴值",
+  "gui.you_need_hydration.quenched": "解渴值",
+  "gui.you_need_hydration.dirty": "脏水",
+  "gui.you_need_hydration.clean": "净水",
+  "gui.you_need_hydration.enabled": "启用",
+  "gui.you_need_hydration.disabled": "禁用",
+  "gui.you_need_hydration.add": "添加",
+  "gui.you_need_hydration.remove": "移除",
+  "gui.you_need_hydration.back": "返回",
+  "gui.you_need_hydration.save": "保存",
+  "gui.you_need_hydration.create_profile": "新建",
+  "gui.you_need_hydration.open_folder": "打开文件夹",
+  "gui.you_need_hydration.export_datapack": "导出",
+  "gui.you_need_hydration.import_datapack": "导入",
+  "gui.you_need_hydration.import_datapack_title": "导入数据包",
+  "gui.you_need_hydration.delete_profile": "删除",
+  "gui.you_need_hydration.load_profile": "加载",
+  "gui.you_need_hydration.new_profile_hint": "输入新配置名称...",
+  "gui.you_need_hydration.active_profile": "当前配置: %s",
+
+  "command.you_need_hydration.config_opened": "已打开水分配置界面",
+  "command.you_need_hydration.entry_added": "已添加水分配置: %s",
+  "command.you_need_hydration.entry_removed": "已移除水分配置: %s",
+  
+  "key.you_need_hydration.open_config": "打开水分配置",
+  "key.categories.you_need_hydration": "你需要补水"
+}

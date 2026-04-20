@@ -1,0 +1,55 @@
+{
+  "item.you_need_hydration.dirty_water_bowl": "Dirty Water Bowl",
+  "item.you_need_hydration.purified_water_bowl": "Purified Water Bowl",
+  "item.you_need_hydration.dirty_water_bottle": "Dirty Water Bottle",
+  "item.you_need_hydration.leather_kettle": "Leather Kettle",
+  
+  "effect.you_need_hydration.thirst": "Thirst",
+  
+  "itemGroup.you_need_hydration": "You Need Hydration",
+  
+  "thirst.you_need_hydration.thirst": "Thirst",
+  "thirst.you_need_hydration.quenched": "Quenched",
+  "thirst.you_need_hydration.exhaustion": "Thirst Exhaustion",
+  
+  "tooltip.you_need_hydration.dirty_water": "Dirty Water - Restores less thirst",
+  "tooltip.you_need_hydration.purified_water": "Purified Water - Best restoration",
+  "tooltip.you_need_hydration.kettle_drinks": "Drinks left: %1$s/%2$s",
+  "tooltip.you_need_hydration.kettle_empty": "Empty Kettle - Right-click water source to fill",
+  "tooltip.you_need_hydration.water_dirty": "§cDirty Water§r - Drop near heat source to purify",
+  "tooltip.you_need_hydration.water_purified": "§bPurified Water§r",
+  
+  "death.attack.thirst": "%1$s died of thirst",
+  "death.attack.thirst.player": "%1$s died of thirst while trying to escape %2$s",
+  
+  "gui.you_need_hydration.config_title": "Hydration Config",
+  "gui.you_need_hydration.config_title_with_profile": "Hydration Config - %s",
+  "gui.you_need_hydration.config_selection_title": "Profile Selection",
+  "gui.you_need_hydration.item_id": "Item ID",
+  "gui.you_need_hydration.thirst": "Thirst",
+  "gui.you_need_hydration.quenched": "Quenched",
+  "gui.you_need_hydration.dirty": "Dirty",
+  "gui.you_need_hydration.clean": "Clean",
+  "gui.you_need_hydration.enabled": "Enabled",
+  "gui.you_need_hydration.disabled": "Disabled",
+  "gui.you_need_hydration.add": "Add",
+  "gui.you_need_hydration.remove": "Remove",
+  "gui.you_need_hydration.back": "Back",
+  "gui.you_need_hydration.save": "Save",
+  "gui.you_need_hydration.create_profile": "Create",
+  "gui.you_need_hydration.open_folder": "Open Folder",
+  "gui.you_need_hydration.export_datapack": "Export",
+  "gui.you_need_hydration.import_datapack": "Import",
+  "gui.you_need_hydration.import_datapack_title": "Import Datapack",
+  "gui.you_need_hydration.delete_profile": "Delete",
+  "gui.you_need_hydration.load_profile": "Load",
+  "gui.you_need_hydration.new_profile_hint": "Enter new profile name...",
+  "gui.you_need_hydration.active_profile": "Active Profile: %s",
+  
+  "command.you_need_hydration.config_opened": "Hydration config opened",
+  "command.you_need_hydration.entry_added": "Added hydration entry: %s",
+  "command.you_need_hydration.entry_removed": "Removed hydration entry: %s",
+  
+  "key.you_need_hydration.open_config": "Open Hydration Config",
+  "key.categories.you_need_hydration": "You Need Hydration"
+}

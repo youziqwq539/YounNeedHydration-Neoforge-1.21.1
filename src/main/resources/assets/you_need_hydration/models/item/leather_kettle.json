@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "you_need_hydration:item/leather_kettle"
+  }
+}

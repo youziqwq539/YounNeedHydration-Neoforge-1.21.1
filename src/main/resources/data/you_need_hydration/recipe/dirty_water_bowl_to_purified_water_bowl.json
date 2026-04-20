@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "misc",
+  "cookingtime": 160,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "you_need_hydration:dirty_water_bowl"
+  },
+  "result": {
+    "id": "you_need_hydration:purified_water_bowl",
+    "count": 1
+  }
+}
